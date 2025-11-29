@@ -1,0 +1,296 @@
+/* Responsive styles for 640px to 1200px */
+@media screen and (max-width: 1200px) and (min-width: 641px) {
+    /* Header and Navigation */
+    .header {
+        padding: 15px 5%;
+    }
+    
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .navbar a {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+    
+    /* Home Section */
+    .home {
+        padding: 80px 5% 50px;
+    }
+    
+    .home-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .home-content h3 {
+        font-size: 1.5rem;
+    }
+    
+    .home-content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    
+    .home-sci {
+        margin: 20px 0;
+    }
+    
+    .home-sci a {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .btn-box {
+        padding: 10px 20px;
+        font-size: 14px;
+        margin: 5px;
+    }
+    
+    /* About Section */
+    .about {
+        flex-direction: column;
+        padding: 50px 5%;
+        gap: 30px;
+    }
+    
+    .about-img {
+        text-align: center;
+    }
+    
+    .about-img img {
+        max-width: 300px;
+        height: auto;
+    }
+    
+    .about-text {
+        text-align: center;
+    }
+    
+    .about-text h2 {
+        font-size: 2rem;
+    }
+    
+    .about-text h4 {
+        font-size: 1.3rem;
+    }
+    
+    .about-text p {
+        margin-right: 0;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    
+    /* Services Section */
+    .services {
+        padding: 50px 5%;
+    }
+    
+    .sub-title {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .services-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .service-card {
+        padding: 20px;
+    }
+    
+    .service-card h2 {
+        font-size: 1.2rem;
+    }
+    
+    .service-card p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    
+    .service-img {
+        height: 120px;
+        margin-bottom: 15px;
+    }
+    
+    /* Skills Section */
+    .technical-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+    
+    .bar {
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .bar i {
+        font-size: 1.5rem;
+    }
+    
+    .radial-bars {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .radial-bar {
+        width: 150px;
+        height: 150px;
+    }
+    
+    /* Portfolio Section */
+    .portfolio-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .row {
+        height: 250px;
+    }
+    
+    .layer h5 {
+        font-size: 1.1rem;
+    }
+    
+    .layer p {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+    
+    /* Contact Section */
+    .contact {
+        flex-direction: column;
+        padding: 50px 5%;
+        gap: 40px;
+    }
+    
+    .contact-text {
+        text-align: center;
+    }
+    
+    .contact-text h2 {
+        font-size: 2rem;
+    }
+    
+    .contact-text h4 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-text p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    
+    .contact-list {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .contact-list li {
+        font-size: 14px;
+    }
+    
+    .contact-form {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    /* Footer */
+    .last-text {
+        font-size: 14px;
+        padding: 20px;
+    }
+    
+    .top {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* Additional adjustments for smaller tablets (640px to 768px) */
+@media screen and (max-width: 768px) and (min-width: 641px) {
+    .services-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .technical-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .portfolio-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .navbar a {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+    
+    .home-content h1 {
+        font-size: 2rem;
+    }
+    
+    .home-content h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Utility classes for better responsiveness */
+@media screen and (max-width: 1200px) and (min-width: 641px) {
+    .container {
+        padding: 0 20px;
+    }
+    
+    .home-content,
+    .about-text,
+    .contact-text {
+        text-align: center;
+    }
+    
+    .home-sci,
+    .contact-icons {
+        justify-content: center;
+    }
+    
+    .btn-box {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+
+/* Ensure images are responsive */
+@media screen and (max-width: 1200px) and (min-width: 641px) {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .service-img {
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+/* Improve button spacing for mobile */
+@media screen and (max-width: 1200px) and (min-width: 641px) {
+    .home-content .btn-box,
+    .about-text .btn-box {
+        margin: 8px 5px;
+    }
+}
